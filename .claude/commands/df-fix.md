@@ -3,7 +3,7 @@ description: Run the brownfield bug-fix fast-path.
 ---
 
 Follow the `fix-workflow` instructions directly from
-`skills/fix-workflow/SKILL.md`. This command is the user-invocation boundary; do
+`${CLAUDE_PLUGIN_ROOT}/skills/fix-workflow/SKILL.md`. This command is the user-invocation boundary; do
 not try to invoke the model-hidden orchestrator as another skill.
 
 `$ARGUMENTS` may describe the bug. Follow the skill exactly:
