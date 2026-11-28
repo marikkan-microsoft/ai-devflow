@@ -2,7 +2,7 @@
 description: Run build→PR autonomously after one approval.
 ---
 
-Follow the `autopilot` instructions directly from `skills/autopilot/SKILL.md`.
+Follow the `autopilot` instructions directly from `${CLAUDE_PLUGIN_ROOT}/skills/autopilot/SKILL.md`.
 This command is the user-invocation boundary; do not try to invoke the
 model-hidden orchestrator as another skill.
 
